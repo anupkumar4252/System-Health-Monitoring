@@ -1,4 +1,4 @@
-# Linux System Health Monitoring Script
+#  System Health Monitoring 
 
 ## Project Overview
 A Bash-based Linux system monitoring tool that checks system health and generates alerts when resource usage exceeds predefined thresholds.
